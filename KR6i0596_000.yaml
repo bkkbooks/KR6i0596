@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0596/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘四法經論廣釋開決記
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2785.xml
+    old_id: T85n2785
+hash: sha256:700bf1c202cd6f126d1f5f9a832c85dd1eade54f5f09d7e8d67243ac129fef27

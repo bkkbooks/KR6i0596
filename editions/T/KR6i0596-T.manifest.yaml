@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0596/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0596/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘四法經論廣釋開決記
+  identifiers:
+    krp: KR6i0596
+    cbeta: T85n2785
+    cbeta_old_id: T85n2785
+    authorityid: CA0004805
+    json_key: T2785
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2785.xml
+    old_id: T85n2785
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0596_000-T.yaml, hash: 'sha256:700bf1c202cd6f126d1f5f9a832c85dd1eade54f5f09d7e8d67243ac129fef27'}
+  - {seq: 1, filename: KR6i0596_001-T.yaml, hash: 'sha256:380bf4ffe561b747cb705adfa5a84895c86297c8ea8a397c41ae345f2b42a9fe'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0596_000-T.markers.yaml, hash: 'sha256:8e31e20c9b5892740f064e2abbc2501388715b657a0e4765a11ba53a12b68b9c'}
+  - {seq: 1, role: markers, filename: assets/KR6i0596_001-T.markers.yaml, hash: 'sha256:2baf71c0c184d1d103d4e982e75f888d5fb8a0a498b881eef779a902d6249d48'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0596_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4963
+  label: 大乘四法經論廣釋開決記
+  type: juan
+  level: 1
+hash: sha256:5522d87e198de150eb6a6d202dd734990aea758a927c70ae07869ac7b8e880b1
