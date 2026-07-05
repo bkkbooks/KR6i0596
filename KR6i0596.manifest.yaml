@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0596_000.yaml, hash: 'sha256:700bf1c202cd6f126d1f5f9a832c85dd1eade54f5f09d7e8d67243ac129fef27'}
-  - {seq: 1, filename: KR6i0596_001.yaml, hash: 'sha256:05ffe42f67aab4e252832755f5d54b331f0cf26804bd0d1141e1b5ca9f6fd0c9'}
+  - {seq: 1, filename: KR6i0596_001.yaml, hash: 'sha256:380bf4ffe561b747cb705adfa5a84895c86297c8ea8a397c41ae345f2b42a9fe'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0596_001.markers.yaml, hash: 'sha256:8b9d8c0763ef1657a1e3f1d09babeb173eef535b7ff4c267aae6f2446e2dcd1a'}
+  - {seq: 0, role: markers, filename: assets/KR6i0596_000.markers.yaml, hash: 'sha256:e7aaed81dc342bffe75d8e5d0296c881ff7527892e51abbf1953478d578632fa'}
+  - {seq: 1, role: markers, filename: assets/KR6i0596_001.markers.yaml, hash: 'sha256:ef4bb724c074d550a86785b47291994f926fc42c70fadae730d8b90be2391332'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 大乘四法經論廣釋開決記
   type: juan
   level: 1
-hash: sha256:8c3a3d9af3c8f23c4fbab4a10e1908f903adaf52972fcddd1b21f59e6abc213d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:19682ebcb3eb308ceaf28684db2ef3b331e3b9ae78688d17e325a760d619ea28
