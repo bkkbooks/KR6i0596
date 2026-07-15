@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0596/v1
 canonical_location: https://kanripo.org/bkk/KR6i0596/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大乘四法經論廣釋開決記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0596_000.yaml, hash: 'sha256:700bf1c202cd6f126d1f5f9a832c85dd1eade54f5f09d7e8d67243ac129fef27'}
-  - {seq: 1, filename: KR6i0596_001.yaml, hash: 'sha256:380bf4ffe561b747cb705adfa5a84895c86297c8ea8a397c41ae345f2b42a9fe'}
+  - {seq: 1, filename: KR6i0596_001.yaml, hash: 'sha256:13ff2b77b0a3de0bd0d341a0fcbeb3ec21854ae5d2a37ff89523ceb919150e03'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0596_000.markers.yaml, hash: 'sha256:e7aaed81dc342bffe75d8e5d0296c881ff7527892e51abbf1953478d578632fa'}
-  - {seq: 1, role: markers, filename: assets/KR6i0596_001.markers.yaml, hash: 'sha256:ef4bb724c074d550a86785b47291994f926fc42c70fadae730d8b90be2391332'}
+  - {seq: 1, role: markers, filename: assets/KR6i0596_001.markers.yaml, hash: 'sha256:d51b9121118bca058273f57836e3f2815a66807a685999041d585670519976aa'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 大乘四法經論廣釋開決記
   type: juan
   level: 1
-hash: sha256:19682ebcb3eb308ceaf28684db2ef3b331e3b9ae78688d17e325a760d619ea28
+hash: sha256:8710466722769740e80d465abcfadbf31eec2ff10ced548d03b2c9666686d442
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
